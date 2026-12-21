@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mcd333333.github.io/fintech-law-knowledge-graph/sitemap.xml
