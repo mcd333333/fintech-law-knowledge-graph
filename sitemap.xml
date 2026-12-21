@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mcd333333.github.io/fintech-law-knowledge-graph/</loc>
     <lastmod>2026-12-21</lastmod>
+    <image:image>
+      <image:loc>https://images.cdn.us-central1.gcp.commercetools.com/9a323795-eca9-42ce-9b57-68fcef63e024/Fintech_Law_and_Regu-y8qfbUrq.jpg</image:loc>
+      <image:title>Fintech Law and Regulation: Law and Practice in Malaysia — book cover</image:title>
+      <image:caption>Cover of the book published by Thomson Reuters Malaysia.</image:caption>
+    </image:image>
   </url>
 </urlset>
