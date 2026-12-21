@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "@id": "https://mcd333333.github.io/fintech-law-knowledge-graph/#book",
+  "name": "Fintech Law and Regulation: Law and Practice in Malaysia",
+  "alternateName": "Fintech Law and Regulation Law and Practice in Malaysia",
+  "isbn": [
+    "9786297851556",
+    "9786297851563"
+  ],
+  "numberOfPages": 384,
+  "datePublished": "2026-09-25",
+  "inLanguage": "en",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Maryam Khalid"
+    },
+    {
+      "@type": "Person",
+      "name": "Sherin Kunhibava"
+    },
+    {
+      "@type": "Person",
+      "name": "Thong Ming Sen"
+    },
+    {
+      "@type": "Person",
+      "name": "Petrina Tan Tjin Yi"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Thomson Reuters Malaysia",
+    "url": "https://store.thomsonreuters.com.my/"
+  },
+  "image": "https://images.cdn.us-central1.gcp.commercetools.com/9a323795-eca9-42ce-9b57-68fcef63e024/Fintech_Law_and_Regu-y8qfbUrq.jpg",
+  "url": "https://store.thomsonreuters.com.my/en-MY/product/Fintech-Law-and-Regulation-Law-and-Practice-in-Malaysia-9786297851556/",
+  "sameAs": [
+    "https://openlibrary.org/books/OL63114921M",
+    "https://www.wikidata.org/wiki/Q142243838",
+    "https://www.google.com/search?kgmid=%2Fg%2F11_1n5d54v"
+  ]
+}
